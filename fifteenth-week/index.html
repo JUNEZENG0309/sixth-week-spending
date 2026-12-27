@@ -85,24 +85,24 @@
   <main class="wrap">
     <header class="topbar">
       <div class="brand"><span class="brandmark" aria-hidden="true">◔</span><span>消费账本</span></div>
-      <div class="period">第十五周 · 39 笔记录</div>
+      <div class="period">第十五周 · 31 笔记录</div>
     </header>
     <section class="hero" aria-label="消费总览">
       <div>
         <div class="eyebrow">第十五周总支出</div>
-        <div class="hero-total"><span class="yen">¥</span><span id="total">2,314.87</span></div>
-        <div class="hero-note">餐饮支出占本周消费的 <strong id="foodShare">30.4%</strong>。</div>
+        <div class="hero-total"><span class="yen">¥</span><span id="total">884.15</span></div>
+        <div class="hero-note">餐饮支出占本周消费的 <strong id="foodShare">77.0%</strong>。</div>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat"><span>消费笔数</span><strong id="entryCount">39</strong><small>笔</small></div>
-        <div class="hero-stat"><span>最大单笔</span><strong id="largestAmount">¥882.90</strong><small id="largestName">靴子</small></div>
+        <div class="hero-stat"><span>消费笔数</span><strong id="entryCount">31</strong><small>笔</small></div>
+        <div class="hero-stat"><span>最大单笔</span><strong id="largestAmount">¥64.40</strong><small id="largestName">披萨</small></div>
       </div>
     </section>
     <div class="grid">
       <section class="card" aria-labelledby="category-title">
         <div class="section-head"><h2 id="category-title">花在了哪里</h2><span class="minor">按用途分类</span></div>
         <div class="category-body">
-          <div class="donut" id="donut" role="img" aria-label="消费分类占比"><div class="donut-center"><span id="donutLabel">餐饮</span><strong id="donutValue">¥702.69</strong><small id="donutPercent">30.4%</small></div></div>
+          <div class="donut" id="donut" role="img" aria-label="消费分类占比"><div class="donut-center"><span id="donutLabel">餐饮</span><strong id="donutValue">¥681.18</strong><small id="donutPercent">77.0%</small></div></div>
           <div class="legend" id="legend"></div>
         </div>
       </section>
@@ -112,7 +112,7 @@
       </section>
     </div>
     <section class="card records" aria-labelledby="records-title">
-      <div class="records-heading"><h2 id="records-title">逐笔明细 <span class="record-count" id="visibleCount">39 笔</span></h2></div>
+      <div class="records-heading"><h2 id="records-title">逐笔明细 <span class="record-count" id="visibleCount">31 笔</span></h2></div>
       <div class="filters" id="filters" aria-label="按分类筛选明细"></div>
       <div class="table-head" aria-hidden="true"><div>序号</div><div>项目</div><div>分类</div><div>金额</div></div>
       <div id="recordList"></div>
@@ -120,7 +120,7 @@
     <p class="note">按提供的顺序展示。原始记录没有日期，因此不显示每日消费趋势。</p>
   </main>
   <script>
-    const rows = [[22072, '看痘痘', '医疗健康'], [8799, '帽子', '服饰'], [2500, '电费', '生活服务'], [5980, '披萨', '餐饮'], [500, '洗衣', '生活服务'], [667, '打扫', '生活服务'], [980, '烘干', '生活服务'], [3730, '饺子', '餐饮'], [1080, '大福', '餐饮'], [1100, '水', '饮水'], [17800, '衣服', '服饰'], [5200, '盖浇饭', '餐饮'], [500, '水', '饮水'], [5015, '药', '医疗健康'], [5125, '药', '医疗健康'], [2200, '绷带', '医疗健康'], [4940, 'KFC', '餐饮'], [690, '大福', '餐饮'], [3100, '盖浇饭', '餐饮'], [1620, '面条', '餐饮'], [3220, '饺子', '餐饮'], [3680, '酸菜鱼', '餐饮'], [3320, '蛋包饭', '餐饮'], [1800, '手撕鸡拌饭', '餐饮'], [6900, '披萨', '餐饮'], [2260, '鞋垫', '日用品'], [680, '水', '饮水'], [6680, '麻辣烫', '餐饮'], [1680, '面包', '餐饮'], [3620, '咖喱饭', '餐饮'], [1870, '糖水', '餐饮'], [4300, '盒饭', '餐饮'], [750, '水', '饮水'], [3269, '盖饭', '餐饮'], [500, '洗衣', '生活服务'], [980, '烘干', '生活服务'], [500, '水', '饮水'], [3590, 'KFC', '餐饮'], [88290, '靴子', '服饰']];
+    const rows = [[5900, '洗鞋', '生活服务'], [667, '清洁', '生活服务'], [2700, '盖浇饭', '餐饮'], [500, '水', '饮水'], [1680, '糖水', '餐饮'], [3200, '盖浇饭', '餐饮'], [3200, '饺子', '餐饮'], [1100, '水', '饮水'], [4600, '盖浇饭', '餐饮'], [2298, '饺子', '餐饮'], [2220, '盖浇饭', '餐饮'], [2680, '盖浇饭', '餐饮'], [6440, '披萨', '餐饮'], [5000, '电费', '生活服务'], [4200, '饺子', '餐饮'], [3960, '冒菜', '餐饮'], [2690, '炒饭', '餐饮'], [3490, '奶茶', '餐饮'], [500, '水', '饮水'], [2900, '盖浇饭', '餐饮'], [2680, '练习册', '学习'], [3400, '盖浇饭', '餐饮'], [1480, '洗衣', '生活服务'], [2320, '炒饭', '餐饮'], [500, '水', '饮水'], [2880, '汉堡', '餐饮'], [4680, '盖浇饭', '餐饮'], [1970, '水', '饮水'], [2360, '饺子', '餐饮'], [2940, '乳鸽', '餐饮'], [3280, '盖浇饭', '餐饮']];
     const palette = {'餐饮':'#6ccfbc','医疗健康':'#f39f84','饮水':'#77bde0','生活服务':'#b8a7e9','日用品':'#f5c66a','服饰':'#f5c66a','交通出行':'#93a9ef','学习':'#e6a1ba'};
     const money = cents => '¥' + (cents/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
     const total = rows.reduce((sum,row)=>sum+row[0],0);
